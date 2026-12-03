@@ -1,0 +1,19 @@
+{
+  "creators": [
+    {
+      "affiliation": "ANULUM",
+      "name": "Šotek, Miroslav",
+      "orcid": "0009-0009-3560-0851"
+    }
+  ],
+  "description": "Architecture-only repository validation tooling and design for hazardous-energy and safety circuits: hardwired fail-closed interlocks with single-fault proofs, high-voltage pulsed-power drivers, cryogenic and RF chains, isolated bio-signal front ends and observed interlock state. No interlock verifier, single-fault analyser, driver specification checker or qualified record schema is released.",
+  "keywords": [
+    "hardwired interlocks",
+    "single-fault analysis",
+    "high-voltage and isolation design",
+    "evidence provenance"
+  ],
+  "license": "AGPL-3.0-or-later",
+  "title": "Circuit Power And Interlocks",
+  "upload_type": "software"
+}

@@ -1,0 +1,30 @@
+{
+  "capabilities": [],
+  "claims": [],
+  "domain_runtime_dependencies": [],
+  "evidence_maturity": "architecture_only",
+  "lifecycle": "local_scaffold",
+  "owner_group": "SC-NEUROMORPHIC-COMPUTING-SYSTEMS",
+  "planned_owned_schema_ids": [
+    "circuit_power_and_interlocks.hardwired_veto_spec.v1",
+    "circuit_power_and_interlocks.fmeda_single_fault_proof.v1",
+    "circuit_power_and_interlocks.hv_pulsed_power_driver_spec.v1",
+    "circuit_power_and_interlocks.cryo_rf_chain_spec.v1",
+    "circuit_power_and_interlocks.bio_afe_isolation_spec.v1",
+    "circuit_power_and_interlocks.interlock_state.v1"
+  ],
+  "qualified_owned_schema_ids": [],
+  "repository_name": "CIRCUIT-POWER-AND-INTERLOCKS",
+  "tooling_python": {
+    "actual_version": "3.13.16",
+    "design_baseline": "3.13",
+    "development_lock_sha256": "f271d3dc77d1336cf1d23143974edcff56313639ef6274635c9039bd857c12f0",
+    "supported_range": ">=3.13.16,<3.14"
+  },
+  "validation_profile": {
+    "id": "gotm.enterprise-repository-tier0.local-scaffold",
+    "profile_sha256": "f453a70eae008c41f8d26a1f495ec3636f64739bcedb9caac0bdf8774300905c",
+    "revision": "2026-10-04",
+    "standard_sha256": "8421674a61444474447fad2f4d2bfc54dc5a1ea12ae988785e57dbcab385938c"
+  }
+}
