@@ -18,7 +18,7 @@
       "const": "architecture_only"
     },
     "lifecycle": {
-      "const": "local_scaffold"
+      "const": "public_repository"
     },
     "owner_group": {
       "const": "SC-NEUROMORPHIC-COMPUTING-SYSTEMS"
@@ -32,6 +32,9 @@
         "circuit_power_and_interlocks.bio_afe_isolation_spec.v1",
         "circuit_power_and_interlocks.interlock_state.v1"
       ]
+    },
+    "public_remote": {
+      "const": "https://github.com/anulum/circuit-power-and-interlocks"
     },
     "qualified_owned_schema_ids": {
       "maxItems": 0,
@@ -97,6 +100,7 @@
     "lifecycle",
     "owner_group",
     "planned_owned_schema_ids",
+    "public_remote",
     "qualified_owned_schema_ids",
     "repository_name",
     "tooling_python",

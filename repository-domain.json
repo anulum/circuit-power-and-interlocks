@@ -3,7 +3,7 @@
   "claims": [],
   "domain_runtime_dependencies": [],
   "evidence_maturity": "architecture_only",
-  "lifecycle": "local_scaffold",
+  "lifecycle": "public_repository",
   "owner_group": "SC-NEUROMORPHIC-COMPUTING-SYSTEMS",
   "planned_owned_schema_ids": [
     "circuit_power_and_interlocks.hardwired_veto_spec.v1",
@@ -13,6 +13,7 @@
     "circuit_power_and_interlocks.bio_afe_isolation_spec.v1",
     "circuit_power_and_interlocks.interlock_state.v1"
   ],
+  "public_remote": "https://github.com/anulum/circuit-power-and-interlocks",
   "qualified_owned_schema_ids": [],
   "repository_name": "CIRCUIT-POWER-AND-INTERLOCKS",
   "tooling_python": {

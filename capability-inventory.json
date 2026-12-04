@@ -2,11 +2,11 @@
   "capabilities": [],
   "claims": [],
   "evidence_maturity": "architecture_only",
-  "lifecycle": "local_scaffold",
+  "lifecycle": "public_repository",
   "qualified_owned_schema_ids": [],
   "repository_name": "CIRCUIT-POWER-AND-INTERLOCKS",
   "source_metadata": {
     "path": "repository-domain.json",
-    "sha256": "4392526f292f3a5dad572965cb09039484bd42eca6da5d200dbd6884fdc87d2c"
+    "sha256": "244ae43557c5f7849211add4450491f4efeb19a885424ff1afd1037103cb8800"
   }
 }

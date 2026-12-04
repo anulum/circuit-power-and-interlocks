@@ -10,6 +10,11 @@ CIRCUIT-POWER-AND-INTERLOCKS — repository foundation
 
 # Circuit Power And Interlocks
 
+[![Repository correctness](https://github.com/anulum/circuit-power-and-interlocks/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/anulum/circuit-power-and-interlocks/actions/workflows/ci.yml)
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/anulum)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-anulum-ffdd00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/anulum)
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
+
 Circuit Power And Interlocks is being built to specify and check the circuits where a fault can hurt people or destroy equipment, deterministically and without machine learning in any decision. It covers:
 
 - hardwired, fail-closed interlock and veto circuits with no software in their trip path;
@@ -18,6 +23,8 @@ Circuit Power And Interlocks is being built to specify and check the circuits wh
 - cryogenic and RF signal chains;
 - isolated bio-signal front ends;
 - a typed record of each interlock's observed state.
+
+Circuit Power And Interlocks is part of the **SC Neuromorphic Computing Systems** group (SC-NEUROMORPHIC-COMPUTING-SYSTEMS). The [group and project map](https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md) shows the whole programme and where this repository sits in it.
 
 This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed interlock verifier, single-fault analyser, driver specification checker or qualified record schema.
 
