@@ -20,6 +20,7 @@ CIRCUIT-POWER-AND-INTERLOCKS — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/circuit-power-and-interlocks)](https://api.reuse.software/info/github.com/anulum/circuit-power-and-interlocks)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17590/badge)](https://www.bestpractices.dev/projects/17590)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24985303.svg)](https://doi.org/10.5281/zenodo.24985303)
 
 Circuit Power And Interlocks is being built to specify and check the circuits where a fault can hurt people or destroy equipment, deterministically and without machine learning in any decision. It covers:
 
@@ -112,7 +113,7 @@ None of the planned record schemas is registered or qualified by this foundation
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
-- a hosted service, released package or DOI;
+- a hosted service or released package;
 - a safety verdict, a functional-safety or medical certification, or a built circuit.
 
 ## Licence
