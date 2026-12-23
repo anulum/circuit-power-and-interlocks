@@ -24,6 +24,7 @@ Spreading them across general repositories would let those rules erode.
 ## Decision
 
 **What Circuit Power And Interlocks owns:**
+
 - hardwired veto specification;
 - single-fault proof;
 - high-voltage pulsed-power driver specification;
@@ -50,6 +51,7 @@ Spreading them across general repositories would let those rules erode.
 **What it cannot qualify:** unimplemented schemas, analysers, circuit designs, built circuits or any safety verdict.
 
 **Architectural consequences:**
+
 - Design evidence flows to the safety-case owner, and the safety verdict and the reset never flow back into software.
 - The interlock state record observes and never commands.
 - Circuit designs take the CERN-OHL-S-2.0 licence when they are added.

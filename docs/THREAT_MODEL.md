@@ -23,12 +23,14 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - owner limit records for equipment, quantum hardware and plant safety;
 - compiled netlists, part records and derating profiles;
 - proof-test and trip-time measurements;
 - observed interlock states.
 
 They grant no authority to:
+
 - give a safety verdict, reset an interlock or authorise its bypass;
 - energise equipment or change an owner's limits;
 - claim functional-safety, medical or isolation certification, or spend.

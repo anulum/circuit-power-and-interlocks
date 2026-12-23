@@ -13,6 +13,7 @@ CIRCUIT-POWER-AND-INTERLOCKS — repository foundation
 ## Current foundation
 
 **Being qualified:**
+
 - repository identity and legal texts;
 - architecture and governance;
 - native documentation;
@@ -28,12 +29,14 @@ CIRCUIT-POWER-AND-INTERLOCKS — repository foundation
 4. **Driver, chain and front-end specification checks** against the limits their owners set.
 
 **Enrolled with every implementation change:**
+
 - strict native typing and linting;
 - native documentation;
 - meaningful statement and branch coverage;
 - affected boundary tests and benchmarks.
 
 **Requires its own evidence and explicit approval:**
+
 - the safety verdict, given by the plant's safety-case owner;
 - an independent functional-safety assessment and accredited isolation testing;
 - the first hardware design file, which brings the CERN-OHL-S-2.0 licence text and its REUSE annotations;

@@ -17,10 +17,10 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "CIRCUIT-POWER-AND-INTERLOCKS",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "f7d7dec9b1b88b9643eb1208e5ebebd1ece6721471753b47e0aa4f1e489643bc",
-    "supported_range": ">=3.13.16,<3.14"
+    "development_lock_sha256": "c265a56e0829ed7ea045fef93aba638de2d245785b7566eb30099f690b709198",
+    "supported_range": ">=3.13.18,<3.14"
   },
   "validation_profile": {
     "id": "gotm.enterprise-repository-tier0.local-scaffold",

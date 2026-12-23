@@ -40,6 +40,7 @@ Circuit Power And Interlocks is part of the **SC Neuromorphic Computing Systems*
 This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed interlock verifier, single-fault analyser, driver specification checker or qualified record schema.
 
 **What does not exist yet:**
+
 - an interlock or veto specification checker;
 - a single-fault or failure-mode analyser;
 - a high-voltage, cryogenic, RF or bio-signal specification checker;
@@ -71,6 +72,7 @@ This checkout contains repository validation tooling and documentation only. Ful
 | Circuit Lab | proof-test and trip-time measurements |
 
 **Capability registration and handoffs:**
+
 - It registers its tool-profile manifest with Circuit Core.
 - It feeds:
   - circuit specifications to Circuit Schematics, which instantiates them;
@@ -79,6 +81,7 @@ This checkout contains repository validation tooling and documentation only. Ful
   - interlock state records to the plant's integration and control layer, which observes and never commands through them.
 
 **Explicit non-claims and operating boundaries:**
+
 - Every specification and analysis check is deterministic and uses no machine learning.
 - **No software here can arm, trip, reset or bypass an interlock, or energise equipment.** The interlock state record only observes.
 - A specification or a single-fault proof is design evidence, not a functional-safety certification; that assessment belongs to a competent independent body.
@@ -87,6 +90,7 @@ This checkout contains repository validation tooling and documentation only. Ful
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -101,6 +105,7 @@ Metadata declares architecture-only maturity with empty implemented domain capab
 ## Intended evidence
 
 Every future domain artefact will carry:
+
 - the platform's common provenance envelope;
 - its source and environment digests;
 - its confidentiality compartment;
@@ -113,6 +118,7 @@ None of the planned record schemas is registered or qualified by this foundation
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service or released package;
 - a safety verdict, a functional-safety or medical certification, or a built circuit.
 
@@ -146,6 +152,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). Hardware design files, su
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine
