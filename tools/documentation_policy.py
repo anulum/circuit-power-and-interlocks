@@ -21,7 +21,7 @@ MAX_BYTES = 2_097_152
 SITE_PATH = "/circuit-power-and-interlocks/"
 SELECTED_INPUTS = {
     "mkdocs.yml": "11d8867c2a9c2f99817c289afa893a8c6d5bef78efeea4dd2ad6842dbae02903",
-    "tools/documentation_hooks.py": "6eff2e5c371bdc059ccfae41b14b64f47f03b68b145aa05e7f7ba8e31f7ca4d6",
+    "tools/documentation_hooks.py": "79820a484265878d408aa1b0e243c430df73efe34b30a1100e64ab3dc1a89623",
     "CITATION.cff": "0998a70a4283b0c21c4af7e8ea22e4ee78d96ed3bf3a6a861e387eedc461b3ba",
     ".zenodo.json": "0e5475586b35c8211d13226260d917d2b9b224dec015de98739a7a0fb1df5a9b",
 }
@@ -185,7 +185,7 @@ def validate_documentation_configuration(root: Path) -> DocumentationReport:
 
     Parameters
     ----------
-    root : pathlib.Path
+    root : Path
         Caller-selected checkout; no builder or documented module is invoked.
 
     Returns
