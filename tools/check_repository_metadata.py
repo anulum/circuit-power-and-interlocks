@@ -22,7 +22,7 @@ REPOSITORY_NAME = "CIRCUIT-POWER-AND-INTERLOCKS"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/circuit-power-and-interlocks"
-LOCK_SHA256 = "508032e4b205570ad2e00472cc8586da25c937ebd46f104a0ac3f17283d4315d"
+LOCK_SHA256 = "4aca5f41d39e3d8eb4fcc1016575cf3f4d8fdd21f056496d3049144c9f4f8e4d"
 MAX_INPUT_BYTES = 1_048_576
 #: The six record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
